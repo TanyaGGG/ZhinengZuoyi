@@ -1,0 +1,37 @@
+# Keil
+*.uvguix.*
+*.uvopt
+*.dep
+*.bak
+*.scvd
+*.crf
+*.d
+*.o
+*.lst
+*.htm
+*.hex
+*.bin
+*.axf
+*.map
+RTE/
+Listings/
+Objects/
+DebugConfig/
+EventRecorderStub.scvd
+
+# CubeMX
+.mxproject
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Build artifacts
+build/
+out/
+
+# VL53L0X 下载（脚本会下载，不入库）
+Drivers/VL53L0X/core/
+*.zip

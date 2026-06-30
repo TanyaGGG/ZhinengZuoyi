@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ff7eb3" />
+  <title>心跳同频 · 异地恋亲密日记</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%92%9E%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- 复用的 SVG LOGO 库（隐藏渲染，但 symbol 内仅用纯色，避免 use 引用外部渐变失效） -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <!-- ===== 男方 4 个 ===== -->
+
+      <!-- M1 真人插入：两环交错 + 心 -->
+      <symbol id="logo-m-real" viewBox="0 0 64 64">
+        <circle cx="22" cy="32" r="18" fill="#dbeafe" stroke="#3b82f6" stroke-width="4"/>
+        <circle cx="42" cy="32" r="18" fill="#fce7f3" stroke="#ec4899" stroke-width="4" fill-opacity="0.7"/>
+        <path d="M32 26c-3-5-12-3-12 4 0 7 12 16 12 16s12-9 12-16c0-7-9-9-12-4z" fill="#e11d48"/>
+        <path d="M32 30c-1.5-2.5-6-1-6 3 0 4 6 9 6 9s6-5 6-9c0-4-4.5-5.5-6-3z" fill="#fda4af"/>
+      </symbol>
+
+      <!-- M2 打飞机：火焰 -->
+      <symbol id="logo-m-solo" viewBox="0 0 64 64">
+        <path d="M32 4c5 9 18 14 18 30 0 10-8 18-18 18s-18-8-18-18c0-9 5-14 9-19 3-4 6-7 9-11z"
+              fill="#8b5cf6" stroke="#5b21b6" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M32 18c3 6 11 10 11 22 0 6-5 10-11 10s-11-4-11-10c0-6 3-9 5-13 2-3 3-5 6-9z"
+              fill="#f59e0b"/>
+        <path d="M32 30c2 3 6 6 6 12 0 3-3 6-6 6s-6-3-6-6c0-4 2-6 3-8 1-1 2-2 3-4z"
+              fill="#fde047"/>
+        <ellipse cx="32" cy="44" rx="2.5" ry="3.5" fill="#fff"/>
+      </symbol>
+
+      <!-- M3 被打飞机：双手捧心 -->
+      <symbol id="logo-m-served" viewBox="0 0 64 64">
+        <path d="M32 12c-5-9-20-6-20 6 0 13 20 24 20 24s20-11 20-24c0-12-15-15-20-6z" fill="#e11d48" stroke="#9f1239" stroke-width="2"/>
+        <path d="M32 20c-3-5-10-3-10 3 0 6 10 12 10 12s10-6 10-12c0-6-7-8-10-3z" fill="#fff" fill-opacity="0.4"/>
+        <path d="M4 42c5-5 12-6 18-3l5 4c2 1 2 5 0 6l-2 1c-2 1-5 1-7 0L7 47c-2-1-4-3-3-5z"
+              fill="#3b82f6" stroke="#1e40af" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M60 42c-5-5-12-6-18-3l-5 4c-2 1-2 5 0 6l2 1c2 1 5 1 7 0L57 47c2-1 4-3 3-5z"
+              fill="#3b82f6" stroke="#1e40af" stroke-width="2" stroke-linejoin="round"/>
+      </symbol>
+
+      <!-- M4 纯幻想：云 + 心 + 星 -->
+      <symbol id="logo-m-fantasy" viewBox="0 0 64 64">
+        <path d="M14 46c-6 0-10-4-10-9s4-8 9-8c1-8 8-13 17-13s15 5 16 13c6 0 10 3 10 8s-4 9-10 9H14z"
+              fill="#a78bfa" stroke="#5b21b6" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M14 46c-6 0-10-4-10-9s4-8 9-8c1-8 8-13 17-13 3 0 5 1 7 2-4 1-7 4-9 8-1 8-8 13-17 13-2 0-4 0-6-1 1 4 5 8 9 8z"
+              fill="#fff" fill-opacity="0.25"/>
+        <path d="M32 26c-3-4-10-2-10 4 0 6 10 14 10 14s10-8 10-14c0-6-7-8-10-4z" fill="#e11d48"/>
+        <path d="M52 8l2.5 5 5 .8-3.5 3.5.8 5-4.8-2.5-4.8 2.5.8-5L44 13.8l5-.8z" fill="#fbbf24" stroke="#b45309" stroke-width="1"/>
+        <path d="M8 12l1.8 3.5 3.7.6-2.6 2.6.6 3.7-3.5-1.8-3.5 1.8.6-3.7L2.5 16.1l3.7-.6z" fill="#fff" stroke="#a78bfa" stroke-width="1"/>
+      </symbol>
+
+      <!-- ===== 女方 4 个 ===== -->
+
+      <!-- F1 真人纳入：双花瓣交融 + 中心 -->
+      <symbol id="logo-f-real" viewBox="0 0 64 64">
+        <path d="M32 6c10 6 14 18 6 30-3 4-3 8 0 12-5-2-10-2-12 0 4-4 4-8 1-12-8-12-5-24 5-30z" fill="#ec4899"/>
+        <path d="M32 6c-10 6-14 18-6 30 3 4 3 8 0 12 5-2 10-2 12 0-4-4-4-8-1-12 8-12 5-24-5-30z" fill="#a855f7" fill-opacity="0.85"/>
+        <circle cx="32" cy="32" r="7" fill="#fff7f0"/>
+        <circle cx="32" cy="32" r="3.5" fill="#e11d48"/>
+      </symbol>
+
+      <!-- F2 棒棒纳入：水晶棒 + 火花 -->
+      <symbol id="logo-f-toy" viewBox="0 0 64 64">
+        <rect x="26" y="22" width="12" height="36" rx="6" fill="#a855f7" stroke="#5b21b6" stroke-width="2"/>
+        <rect x="28" y="24" width="3" height="28" rx="1.5" fill="#fff" fill-opacity="0.5"/>
+        <ellipse cx="32" cy="58" rx="6" ry="2.5" fill="#5b21b6" fill-opacity="0.45"/>
+        <path d="M32 4c5 4 11 9 11 16 0 6-5 10-11 10s-11-4-11-10c0-7 6-12 11-16z" fill="#ec4899" stroke="#9f1239" stroke-width="2"/>
+        <ellipse cx="29" cy="14" rx="3" ry="4" fill="#fff" fill-opacity="0.65"/>
+        <path d="M10 26l2 4 4.5.8-3.2 3.2.8 4.5-4.1-2.1-4.1 2.1.8-4.5L3.5 30.8l4.5-.8z" fill="#fbbf24"/>
+        <path d="M54 38l1.5 3 3.5.6-2.5 2.5.6 3.5-3.1-1.6-3.1 1.6.6-3.5-2.5-2.5 3.5-.6z" fill="#fbbf24"/>
+      </symbol>
+
+      <!-- F3 阴蒂：花瓣绽放 -->
+      <symbol id="logo-f-clit" viewBox="0 0 64 64">
+        <g transform="translate(32 32)">
+          <g>
+            <ellipse cx="0" cy="-19" rx="9" ry="15" fill="#ec4899" stroke="#9f1239" stroke-width="1.5"/>
+            <ellipse cx="0" cy="-19" rx="9" ry="15" fill="#a855f7" stroke="#5b21b6" stroke-width="1.5" transform="rotate(72)"/>
+            <ellipse cx="0" cy="-19" rx="9" ry="15" fill="#ec4899" stroke="#9f1239" stroke-width="1.5" transform="rotate(144)"/>
+            <ellipse cx="0" cy="-19" rx="9" ry="15" fill="#a855f7" stroke="#5b21b6" stroke-width="1.5" transform="rotate(216)"/>
+            <ellipse cx="0" cy="-19" rx="9" ry="15" fill="#ec4899" stroke="#9f1239" stroke-width="1.5" transform="rotate(288)"/>
+          </g>
+          <circle r="9" fill="#fff7f0" stroke="#fda4af" stroke-width="1.5"/>
+          <circle r="4.5" fill="#e11d48"/>
+        </g>
+      </symbol>
+
+      <!-- F4 纯幻想：弯月 + 星 -->
+      <symbol id="logo-f-fantasy" viewBox="0 0 64 64">
+        <path d="M44 6a26 26 0 1 0 14 38 20 20 0 1 1-14-38z" fill="#a855f7" stroke="#5b21b6" stroke-width="2.5"/>
+        <path d="M10 18l2.5 5 5 .8-3.5 3.5.8 5-4.8-2.5-4.8 2.5.8-5L2.5 23.8l5-.8z" fill="#fbbf24" stroke="#b45309" stroke-width="1"/>
+        <path d="M52 50l1.8 3.5 4 .6-2.9 2.9.7 4-3.6-1.9-3.6 1.9.7-4-2.9-2.9 4-.6z" fill="#fff" stroke="#a855f7" stroke-width="1"/>
+        <circle cx="18" cy="50" r="2" fill="#fff" stroke="#a855f7" stroke-width="0.8"/>
+        <circle cx="56" cy="22" r="1.8" fill="#fff" stroke="#a855f7" stroke-width="0.8"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="app">
+    <!-- 顶部：用户切换 + 标题 -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-icon">💞</span>
+        <div>
+          <h1>心跳同频</h1>
+          <p class="brand-sub">异地恋亲密日记</p>
+        </div>
+      </div>
+      <div class="role-switch" role="tablist" aria-label="切换视角">
+        <button class="role-btn active" data-role="self" role="tab" aria-selected="true">我</button>
+        <button class="role-btn" data-role="partner" role="tab" aria-selected="false">TA</button>
+      </div>
+    </header>
+
+    <!-- 双方状态条 -->
+    <section class="hero-cards">
+      <article class="status-card" id="card-me">
+        <div class="card-head">
+          <span class="dot dot-me"></span>
+          <span class="who">我</span>
+          <span class="gender-tag" id="my-gender-tag">男</span>
+        </div>
+        <div class="today-count">
+          <span class="num" id="my-today-count">0</span><span class="unit">次 / 今天</span>
+        </div>
+        <div class="recent-row" id="my-recent"></div>
+        <button class="mini-btn" id="switch-gender">切换性别</button>
+      </article>
+
+      <article class="status-card" id="card-partner">
+        <div class="card-head">
+          <span class="dot dot-partner"></span>
+          <span class="who">TA</span>
+          <span class="gender-tag" id="partner-gender-tag">女</span>
+        </div>
+        <div class="today-count">
+          <span class="num" id="partner-today-count">0</span><span class="unit">次 / 今天</span>
+        </div>
+        <div class="recent-row" id="partner-recent"></div>
+        <div class="mood-line" id="partner-mood">TA 还没打卡，发条消息问问？</div>
+      </article>
+    </section>
+
+    <!-- 打卡区 -->
+    <section class="panel checkin">
+      <div class="panel-head">
+        <h2>给此刻打个卡</h2>
+        <span class="panel-sub" id="checkin-sub">选择当下的状态，记录每一次心动</span>
+      </div>
+      <div class="logo-grid" id="logo-grid"><!-- JS 渲染 --></div>
+      <div class="checkin-tip">点一下就打卡 · 一天可记录无数次 ✨</div>
+    </section>
+
+    <!-- 日历 -->
+    <section class="panel calendar-panel">
+      <div class="panel-head">
+        <h2 id="calendar-title">2026 年 6 月</h2>
+        <div class="cal-nav">
+          <button id="cal-prev" aria-label="上个月">‹</button>
+          <button id="cal-today" aria-label="回到今天">今天</button>
+          <button id="cal-next" aria-label="下个月">›</button>
+        </div>
+      </div>
+      <div class="weekdays">
+        <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+      </div>
+      <div class="calendar-grid" id="calendar-grid"></div>
+      <div class="legend">
+        <span class="legend-title">图例：</span>
+        <span class="legend-item"><span class="dot dot-me"></span>我的</span>
+        <span class="legend-item"><span class="dot dot-partner"></span>TA 的</span>
+      </div>
+    </section>
+
+    <!-- 月度统计 -->
+    <section class="panel stats">
+      <div class="panel-head"><h2>本月小总结</h2></div>
+      <div class="stats-grid" id="stats-grid"></div>
+    </section>
+
+    <footer class="footer">
+      <p>数据只在本设备保存 · 想要真同步可在云端接入 Firebase / Supabase</p>
+      <p class="brand-line">made with 💞 for the long-distance ones</p>
+    </footer>
+  </div>
+
+  <!-- 日详情弹层 -->
+  <div class="modal" id="day-modal" aria-hidden="true">
+    <div class="modal-card">
+      <header class="modal-head">
+        <h3 id="modal-title">日详情</h3>
+        <button class="close-btn" id="modal-close" aria-label="关闭">×</button>
+      </header>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
